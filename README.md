@@ -11,6 +11,10 @@
 
 ## 🌟 Features
 
+
+
+
+
 ### 🔍 **Smart Job Discovery**
 - **Multi-Platform Scraping**: LinkedIn, Indeed, and company career pages
 - **Intelligent Filtering**: AI-powered job relevance scoring
