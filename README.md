@@ -152,7 +152,7 @@ Once running, access these services:
   - End-to-end integration testing (job discovery → application)
   - Performance testing for high-volume processing
   - Security testing with OWASP compliance
-  - 90%+ code coverage target
+  - 91%+ code coverage target
 
 ### **Phase 7: Production Optimization** (Week 8)
 **Status**: Planning Phase
