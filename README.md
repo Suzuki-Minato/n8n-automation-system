@@ -7,7 +7,7 @@
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED)](https://www.docker.com/)
 [![OpenAI](https://img.shields.io/badge/OpenAI-Integrated-412991)](https://openai.com/)
 [![Security](https://img.shields.io/badge/Security-First-green.svg)](SECURITY.md)
-[![CI/CD](https://github.com/joelfuller2016/n8n-job-automation-system/workflows/🚀%20CI/CD%20Pipeline/badge.svg)](https://github.com/joelfuller2016/n8n-job-automation-system/actions)
+[![CI/CD](https://github.com/Suzuki-Minato/n8n-automation-system/workflows/🚀%20CI/CD%20Pipeline/badge.svg)](https://github.com/Suzuki-Minato/n8n-automation-system/actions)
 
 ## 🌟 Features
 
@@ -54,7 +54,7 @@
 ## 🚀 Quick Start
 
 ### **Option 1: Dev Container (Recommended)**
-[![Open in Dev Containers](https://img.shields.io/static/v1?label=Dev%20Containers&message=Open&color=blue&logo=visualstudiocode)](https://vscode.dev/redirect?url=vscode://ms-vscode-remote.remote-containers/cloneInVolume?url=https://github.com/joelfuller2016/n8n-job-automation-system)
+[![Open in Dev Containers](https://img.shields.io/static/v1?label=Dev%20Containers&message=Open&color=blue&logo=visualstudiocode)](https://vscode.dev/redirect?url=vscode://ms-vscode-remote.remote-containers/cloneInVolume?url=https://github.com/Suzuki-Minato/n8n-automation-system)
 
 1. **Open in VS Code**: Click the button above or clone the repository
 2. **Automatic Setup**: Dev Container configures everything automatically
@@ -63,7 +63,7 @@
 ### **Option 2: Docker Compose**
 ```bash
 # Clone and setup
-git clone https://github.com/joelfuller2016/n8n-job-automation-system.git
+git clone https://github.com/Suzuki-Minato/n8n-automation-system.git
 cd n8n-job-automation-system
 
 # Configure environment
@@ -100,12 +100,12 @@ Once running, access these services:
 - [x] Dev Container setup for instant development
 - [x] Security scanning and CI/CD pipeline
 - [x] Database and Redis admin interfaces
-- [ ] [Issue #20: LinkedIn Job Discovery Workflow](https://github.com/joelfuller2016/n8n-job-automation-system/issues/20) - Foundation job scraping
-- [ ] [Issue #19: Local PC Deployment Strategy](https://github.com/joelfuller2016/n8n-job-automation-system/issues/19) - Cost optimization and self-hosted setup
+- [ ] [Issue #20: LinkedIn Job Discovery Workflow](https://github.com/Suzuki-Minato/n8n-automation-system/issues/20) - Foundation job scraping
+- [ ] [Issue #19: Local PC Deployment Strategy](https://github.com/Suzuki-Minato/n8n-automation-system/issues/19) - Cost optimization and self-hosted setup
 
 ### **Phase 2: AI Intelligence Engine** (Weeks 2-3)
 **Status**: Planning Complete, Implementation Pending
-- [ ] [Issue #13: AI-Powered Job Intelligence & Matching System](https://github.com/joelfuller2016/n8n-job-automation-system/issues/13) - Core AI features
+- [ ] [Issue #13: AI-Powered Job Intelligence & Matching System](https://github.com/Suzuki-Minato/n8n-automation-system/issues/13) - Core AI features
   - OpenAI integration with cost optimization ($50/month for 500 applications)
   - Job analysis extracting structured data (skills, salary, culture)
   - Skills matching algorithm with 80%+ accuracy
@@ -114,7 +114,7 @@ Once running, access these services:
 
 ### **Phase 3: Multi-Platform Job Discovery** (Week 3)
 **Status**: Specifications Complete
-- [ ] [Issue #14: Indeed Job Discovery Workflow](https://github.com/joelfuller2016/n8n-job-automation-system/issues/14) - Expand beyond LinkedIn
+- [ ] [Issue #14: Indeed Job Discovery Workflow](https://github.com/Suzuki-Minato/n8n-automation-system/issues/14) - Expand beyond LinkedIn
   - Indeed job search with anti-detection measures
   - Structured data extraction and normalization
   - Cross-platform duplicate detection
@@ -122,14 +122,14 @@ Once running, access these services:
 
 ### **Phase 4: Application Automation Engine** (Weeks 4-5)
 **Status**: Detailed Planning Complete
-- [ ] [Issue #15: LinkedIn Easy Apply Automation](https://github.com/joelfuller2016/n8n-job-automation-system/issues/15) - Priority automation
+- [ ] [Issue #15: LinkedIn Easy Apply Automation](https://github.com/Suzuki-Minato/n8n-automation-system/issues/15) - Priority automation
   - Multi-step form navigation and field detection
   - Document upload automation (resumes, cover letters)
   - Anti-detection with human-like timing (1-3 second delays)
   - Rate limiting: 50 applications/day, 5/hour maximum
   - 91%+ application success rate target
 
-- [ ] [Issue #16: Email Application Automation](https://github.com/joelfuller2016/n8n-job-automation-system/issues/16) - Email-based companies
+- [ ] [Issue #16: Email Application Automation](https://github.com/Suzuki-Minato/n8n-automation-system/issues/16) - Email-based companies
   - Professional email template engine with A/B testing
   - Dynamic attachment management and personalization
   - SMTP delivery optimization with authentication (SPF, DKIM, DMARC)
@@ -138,7 +138,7 @@ Once running, access these services:
 
 ### **Phase 5: Advanced Analytics & Intelligence** (Week 6)
 **Status**: Comprehensive Design Complete
-- [ ] [Issue #17: Advanced Analytics & Business Intelligence](https://github.com/joelfuller2016/n8n-job-automation-system/issues/17) - Data-driven optimization
+- [ ] [Issue #17: Advanced Analytics & Business Intelligence](https://github.com/Suzuki-Minato/n8n-automation-system/issues/17) - Data-driven optimization
   - Executive summary dashboard with key metrics
   - Predictive analytics for application success
   - Market intelligence with salary trends and hiring patterns
@@ -147,7 +147,7 @@ Once running, access these services:
 
 ### **Phase 6: Quality Assurance & Testing** (Week 7)
 **Status**: Framework Designed
-- [ ] [Issue #18: Comprehensive Testing Strategy](https://github.com/joelfuller2016/n8n-job-automation-system/issues/18) - Production readiness
+- [ ] [Issue #18: Comprehensive Testing Strategy](https://github.com/Suzuki-Minato/n8n-automation-system/issues/18) - Production readiness
   - Automated unit testing for all critical workflows
   - End-to-end integration testing (job discovery → application)
   - Performance testing for high-volume processing
@@ -304,8 +304,8 @@ We welcome contributions from everyone! Here's how to get started:
 ### **For New Contributors**
 1. **Read**: [Code of Conduct](CODE_OF_CONDUCT.md) and [Contributing Guide](CONTRIBUTING.md)
 2. **Setup**: Use Dev Container for instant development environment
-3. **Pick an Issue**: Look for issues labeled [`good-first-issue`](https://github.com/joelfuller2016/n8n-job-automation-system/labels/good-first-issue)
-4. **Get Help**: Join our [community discussions](https://github.com/joelfuller2016/n8n-job-automation-system/discussions)
+3. **Pick an Issue**: Look for issues labeled [`good-first-issue`](https://github.com/Suzuki-Minato/n8n-automation-system/labels/good-first-issue)
+4. **Get Help**: Join our [community discussions](https://github.com/Suzuki-Minato/n8n-automation-system/discussions)
 
 ### **Contribution Types**
 - 🐛 **Bug Reports**: Help us identify and fix issues
@@ -336,8 +336,8 @@ We welcome contributions from everyone! Here's how to get started:
 ## 📞 Support & Community
 
 - **📖 Documentation**: Comprehensive guides and tutorials
-- **💬 Discussions**: [GitHub Discussions](https://github.com/joelfuller2016/n8n-job-automation-system/discussions)
-- **🐛 Bug Reports**: [Issue Tracker](https://github.com/joelfuller2016/n8n-job-automation-system/issues)
+- **💬 Discussions**: [GitHub Discussions](https://github.com/Suzuki-Minato/n8n-automation-system/discussions)
+- **🐛 Bug Reports**: [Issue Tracker](https://github.com/Suzuki-Minato/n8n-automation-system/issues)
 - **🔒 Security**: [Security Policy](SECURITY.md)
 - **📧 Contact**: [Email Support](mailto:support@n8n-job-automation.com)
 
@@ -359,7 +359,7 @@ This tool is for educational and personal use. Please:
 
 **🚀 Built with passion by the open source community**
 
-[⭐ Star this repo](https://github.com/joelfuller2016/n8n-job-automation-system/stargazers) | [🍴 Fork it](https://github.com/joelfuller2016/n8n-job-automation-system/fork) | [📢 Share it](https://twitter.com/intent/tweet?text=Check%20out%20this%20amazing%20job%20automation%20system!&url=https://github.com/joelfuller2016/n8n-job-automation-system)
+[⭐ Star this repo](https://github.com/Suzuki-Minato/n8n-automation-system/stargazers) | [🍴 Fork it](https://github.com/Suzuki-Minato/n8n-automation-system/fork) | [📢 Share it](https://twitter.com/intent/tweet?text=Check%20out%20this%20amazing%20job%20automation%20system!&url=https://github.com/Suzuki-Minato/n8n-automation-system)
 
 Made with ❤️ using [n8n](https://n8n.io/), [Docker](https://docker.com/), and [OpenAI](https://openai.com/)
 
